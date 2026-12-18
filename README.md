@@ -20,7 +20,7 @@
 
 ## 🎖️ Certifications (자격증)
 
-* 🛡️ **정보처리기사** <img src="https://img.shields.io/badge/한국산업인력공단-실기시험-blue?style=flat-square">
+* 🛡️ **정보처리기사** <img src="https://img.shields.io/badge/한국산업인력공단-실기시험-blue?style=flat-square&color=20c997">
 * 💻 **컴퓨터활용능력 2급** <img src="https://img.shields.io/badge/대한상공회의소-Certified-success?style=flat-square&color=20c997">
 * 📜 **한국사능력검정시험 3급** <img src="https://img.shields.io/badge/국사편찬위원회-Certified-success?style=flat-square&color=20c997">
 * 💻 **AUTOCAD** <img src="https://img.shields.io/badge/마이크로소프트-Certified-success?style=flat-square&color=20c997">
